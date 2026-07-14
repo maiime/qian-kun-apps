@@ -1,0 +1,8 @@
+{
+  "id": "json-editor",
+  "npm": "@qian-kun/json-editor",
+  "name": "JSON 编辑器",
+  "description": "实用 JSON 编辑工具，支持代码自动格式化、在线编辑、全局查找与批量替换，还可一键复制内容，高效处理 JSON 数据。",
+  "category": "编辑器",
+  "tags": ["json", "编辑器", "格式化"]
+}

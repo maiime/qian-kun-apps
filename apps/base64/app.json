@@ -1,0 +1,8 @@
+{
+  "id": "base64",
+  "npm": "@qian-kun/base64",
+  "name": "Base64 编解码",
+  "description": "Base64 编码与解码工具",
+  "category": "编码",
+  "tags": ["base64", "编码", "解码"]
+}
