@@ -27,8 +27,8 @@ QK 应用市场索引仓库。Shell（桌面应用）通过此仓库获取可安
 ## 上架流程
 
 1. 发布应用到 npm `@qian-kun/<id>`（包根目录含 `icon.png`）
-2. 向本仓库提 PR，新增 `apps/<id>/app.json`
-3. PR 合并后，CI 自动重建 `index.json`，CDN 刷新后商店可见
+2. 向 Gitee 仓库提 PR，新增 `apps/<id>/app.json`
+3. PR 合并后，本地跑 `node scripts/build-index.mjs` 重建 `index.json` 并提交，CDN 刷新后商店可见
 
 ## index.json 结构
 
@@ -41,7 +41,14 @@ QK 应用市场索引仓库。Shell（桌面应用）通过此仓库获取可安
 }
 ```
 
-## 镜像
+## 仓库与镜像
 
-- GitHub（主）：`github.com/maiime/qian-kun-apps`
-- Gitee（镜像）：`gitee.com/maii/qian-kun-apps`
+- **Gitee（主开发仓库）**：`gitee.com/maii/qian-kun-apps`——国内提交在此
+- **GitHub（镜像，供 jsDelivr）**：`github.com/maiime/qian-kun-apps`——由 Gitee「仓库镜像管理」Push 同步
+
+## 维护流程
+
+1. 改 `apps/<id>/app.json`
+2. 本地跑 `node scripts/build-index.mjs` 重新生成 `index.json`（Gitee 无 CI，须本地生成）
+3. 一起 commit 到 Gitee
+4. Gitee 镜像自动同步 GitHub，jsDelivr 刷新后生效
