@@ -36,6 +36,18 @@
         "qrcode",
         "解码"
       ]
+    },
+    {
+      "id": "qrcode-generator",
+      "npm": "@qian-kun/qrcode-generator",
+      "name": "二维码生成器",
+      "description": "二维码生成器，输入文本或链接实时生成二维码，支持下载 PNG 与复制图片到剪贴板。",
+      "category": "编码",
+      "tags": [
+        "二维码",
+        "qrcode",
+        "生成"
+      ]
     }
   ]
 }
