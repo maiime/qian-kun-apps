@@ -1,0 +1,8 @@
+{
+  "id": "qrcode-decoder",
+  "npm": "@qian-kun/qrcode-decoder",
+  "name": "二维码解析器",
+  "description": "二维码解析器，上传图片本地解码，支持 QR / Data Matrix / Aztec 等多码制，结果一键复制。",
+  "category": "编码",
+  "tags": ["二维码", "qrcode", "解码"]
+}
