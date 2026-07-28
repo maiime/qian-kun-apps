@@ -14,6 +14,18 @@
       ]
     },
     {
+      "id": "image-to-base64",
+      "npm": "@qian-kun/image-to-base64",
+      "name": "图片转 Base64",
+      "description": "图片转 Base64 工具，本地将图片转换为 Base64，支持 data URL 与纯 Base64 两种格式切换，结果一键复制。",
+      "category": "编码",
+      "tags": [
+        "base64",
+        "图片",
+        "编码"
+      ]
+    },
+    {
       "id": "json-editor",
       "npm": "@qian-kun/json-editor",
       "name": "JSON 编辑器",
