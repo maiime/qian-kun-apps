@@ -14,6 +14,18 @@
       ]
     },
     {
+      "id": "image-converter",
+      "npm": "@qian-kun/image-converter",
+      "name": "图片格式转换器",
+      "description": "本地批量转换图片格式，支持 PNG/JPEG/WebP/BMP/ICO/GIF/AVIF 互转，逐个下载或一键打包 ZIP。",
+      "category": "图片",
+      "tags": [
+        "图片",
+        "格式转换",
+        "批量"
+      ]
+    },
+    {
       "id": "image-to-base64",
       "npm": "@qian-kun/image-to-base64",
       "name": "图片转 Base64",
