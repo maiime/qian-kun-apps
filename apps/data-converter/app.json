@@ -1,0 +1,8 @@
+{
+  "id": "data-converter",
+  "npm": "@qian-kun/data-converter",
+  "name": "数据格式转换器",
+  "description": "本地实现 JSON / XML / YAML / CSV 四种格式互转，实时转换，支持复制与下载。",
+  "category": "转换",
+  "tags": ["JSON", "XML", "YAML", "CSV", "格式转换"]
+}
